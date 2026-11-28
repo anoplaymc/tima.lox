@@ -1,34 +1,197 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>tima.lox</title>
-  <style>
-    body { font-family: Arial, sans-serif; margin: 40px; }
-    h1 { font-size: 42px; margin-bottom: 22px; }
-    h2 { font-size: 28px; font-weight: 500; margin: 12px 0; }
-    .square-link {
-      display: inline-flex; width: 150px; height: 150px;
-      margin-top: 35px; align-items: center; justify-content: center;
-      background: #eee; border: 2px solid #111; color: #111;
-      text-decoration: none; text-align: center;
-    }
-    .square-link:hover { background: #ddd; }
-  </style>
-</head>
-<body>
-  <h1>Добро пожаловать в секретную жопу интернета, паблик tima.lox</h1>
-  <h2>Даннный сайт не несет никакой</h2>
-  <h2>пользы, он просто порвет вам жопы</h2>
-  <h1> </h1>
-  <h2>как смотреть залитые фотки тимы:</h2>
-  <h2>нажимаете на кнопки авторов</h2>
-  <h2>и у вас открывается предпросмотр фоток</h2>
-  <h2>и их можно листать вниз</h2>
 
-  <a class="square-link" href="page2/index.html">tima.lox original</a>
-  <a class="square-link" href="itzfrox1/index.html">от автора - ItzFroxz1</a>    
-  <a class="square-link" href="https://github.com/anoplaymc/tima.lox">исходный код сайта (github)</a> 
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tima.lox - Главная</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 20px 10px;
+    background: #c8c8c8;
+    color: #222;
+    font-family: "Times New Roman", serif;
+    font-size: 17px;
+}
+
+a {
+    color: #0000cc;
+}
+
+a:visited {
+    color: #551a8b;
+}
+
+a:hover {
+    color: red;
+}
+
+.container {
+    width: 760px;
+    max-width: 95%;
+    margin: auto;
+    background: white;
+    border: 2px outset #888;
+}
+
+.header {
+    background: #263f70;
+    color: white;
+    padding: 15px;
+    border-bottom: 4px double #aaa;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+.header p {
+    margin-bottom: 0;
+}
+
+.nav {
+    background: #ddd;
+    padding: 8px;
+    border-bottom: 1px solid #888;
+}
+
+.content {
+    padding: 20px;
+}
+
+h2 {
+    color: #263f70;
+    border-bottom: 1px solid #aaa;
+    padding-bottom: 4px;
+}
+
+.box {
+    background: #eeeeee;
+    border: 1px solid #999;
+    padding: 12px;
+    margin: 15px 0;
+}
+
+.warning {
+    background: #fff6cc;
+    border: 1px solid #ccaa44;
+    padding: 12px;
+}
+
+.buttons {
+    margin-top: 15px;
+}
+
+.buttons a {
+    display: block;
+    background: #e5eaf3;
+    border: 2px outset #aaa;
+    padding: 12px;
+    margin: 10px 0;
+    text-decoration: none;
+}
+
+.buttons a:hover {
+    background: #d0d9e9;
+    color: red;
+}
+
+.footer {
+    text-align: center;
+    padding: 12px;
+    background: #ddd;
+    border-top: 1px solid #888;
+    font-size: 14px;
+    color: #555;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>tima.lox</h1>
+        <p>Добро пожаловать в секретную жопу интернета.</p>
+    </div>
+
+    <div class="nav">
+        <a href="index.html">Главная</a> |
+        <a href="page2/index.html">Основная галерея</a> |
+        <a href="itzfrox1/index.html">ItzFroxz1</a>
+    </div>
+
+    <div class="content">
+
+        <div class="warning">
+            <b>Внимание!</b><br>
+            Вы находитесь на паблике tima.lox.
+            Сайт создан исключительно ради развлечения.
+            Никакой особой пользы здесь искать не стоит.
+        </div>
+
+        <h2>О сайте</h2>
+
+        <p>
+            tima.lox — небольшой интернет-паблик,
+            в котором публикуются фотографии в отдельных галереях.
+        </p>
+
+        <p>
+            На данный момент доступны основная галерея
+            и отдельная подборка от автора ItzFroxz1.
+        </p>
+
+        <h2>Как смотреть фотографии?</h2>
+
+        <div class="box">
+            1. Выберите интересующую вас галерею ниже.<br><br>
+            2. Откроется страница с фотографиями.<br><br>
+            3. Прокручивайте страницу вниз, чтобы смотреть следующие фотографии.<br><br>
+            4. Для возвращения нажмите «На главную».
+        </div>
+
+        <h2>Галереи</h2>
+
+        <div class="buttons">
+
+            <a href="page2/index.html">
+                <b>tima.lox original</b><br>
+                Основная коллекция фотографий.
+            </a>
+
+            <a href="itzfrox1/index.html">
+                <b>От автора — ItzFroxz1</b><br>
+                Отдельная коллекция фотографий автора.
+            </a>
+
+            <a href="https://github.com/anoplaymc/tima.lox">
+                <b>Исходный код сайта</b><br>
+                Посмотреть проект на GitHub.
+            </a>
+
+        </div>
+
+        <h2>Информация</h2>
+
+        <p>
+            Сайт находится в разработке.
+            Количество фотографий и содержимое галерей
+            могут со временем изменяться.
+        </p>
+
+    </div>
+
+    <div class="footer">
+        tima.lox © 2026<br>
+        Made with HTML
+    </div>
+
+</div>
+
 </body>
 </html>
