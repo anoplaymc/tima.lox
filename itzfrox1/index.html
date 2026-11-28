@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Gallery</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 15px;
+    background: #111;
+}
+
+.gallery {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    display: block;
+}
+</style>
+</head>
+
+<body>
+
+<div class="gallery" id="gallery"></div>
+
+<script>
+const gallery = document.getElementById("gallery");
+
+for (let i = 1; i <= 100; i++) {
+    const img = document.createElement("img");
+
+    img.src = `photo${i}.png`;
+
+    img.onerror = () => img.remove();
+
+    gallery.appendChild(img);
+}
+</script>
+
+</body>
+</html>
